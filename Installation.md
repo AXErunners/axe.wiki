@@ -3,4 +3,4 @@ Download **Axe-Qt** for your operating system from [Releases](https://github.com
 datadir locations :
 * **windows** - %APPDATA%\AXE\
 * **linux** - $HOME/.axe/
-* **osx**: $HOME/Library/Application Support/Axe
+* **macos**: $HOME/Library/Application Support/Axe
