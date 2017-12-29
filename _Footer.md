@@ -1,0 +1,1 @@
+[Setup](https://github.com/AXErunners/axe/wiki/Setup) - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
