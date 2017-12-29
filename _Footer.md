@@ -1,1 +1,1 @@
-[Setup](https://github.com/AXErunners/axe/wiki/Setup) - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
+[Home](https://github.com/AXErunners/axe/wiki) - [Setup](https://github.com/AXErunners/axe/wiki/Setup) - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
