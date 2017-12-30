@@ -1,5 +1,5 @@
-**List of supported commands**
-
+**List of supported commands** <br />
+_Debug window > Console_
 * addmultisigaddress <nrequired> <'["key","key"]'> [account]
 * addredeemscript <redeemScript> [account]
 * backupwallet <destination>
