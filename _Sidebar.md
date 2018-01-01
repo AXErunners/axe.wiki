@@ -5,7 +5,7 @@
 
 ### Tools
 - [walletgenerator](https://axerunners.github.io/walletgenerator.net/)
-- [vanitygen](https://github.com/AXErunners/vanitygen-plus)
+- [vanitygen](https://github.com/exploitagency/vanitygen-plus)
 
 ### Community
 [Slack](https://axe-slack.herokuapp.com)<br />
