@@ -4,7 +4,7 @@
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 
 ### Tools
-- [walletgenerator](https://github.com/AXErunners/walletgenerator.net)
+- [walletgenerator](https://axerunners.github.io/walletgenerator.net/)
 - [vanitygen](https://github.com/AXErunners/vanitygen-plus)
 
 ### Community
