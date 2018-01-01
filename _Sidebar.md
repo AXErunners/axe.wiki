@@ -3,6 +3,9 @@
 - [Installation](https://github.com/AXErunners/axe/wiki/Installation)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 
+### Tools
+- [vanitygen](https://github.com/AXErunners/vanitygen-plus)
+
 ### Community
 [Slack](https://axe-slack.herokuapp.com)<br />
 [Discord](https://discord.gg/RKE5PD9)
