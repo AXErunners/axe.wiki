@@ -1,5 +1,6 @@
 ### Index
 - [Home](https://github.com/AXErunners/axe/wiki)
+- [Information(]https://github.com/AXErunners/axe/wiki/Information)
 - [Setup](https://github.com/AXErunners/axe/wiki/Setup)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 
