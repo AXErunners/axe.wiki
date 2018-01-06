@@ -4,4 +4,4 @@
 - - -
 **Q**: The wallet cannot connect to the main network.
 
-**A**: Depends on your location and other factors, you might need to add extra nodes into `axe.conf` from block explorer's network tab.
+**A**: Depends on your location and other factors, you might need to add some extra nodes into `axe.conf` from block explorer's network tab.
