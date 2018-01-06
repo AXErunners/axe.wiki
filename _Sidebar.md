@@ -3,7 +3,7 @@
 - [Information](https://github.com/AXErunners/axe/wiki/Information)
 - [Setup](https://github.com/AXErunners/axe/wiki/Setup)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
-
+- [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
 ### Tools
 - [block explorer](http://207.246.65.114:3001)
 - [walletgenerator](https://axerunners.github.io/axe-wallet-generator)
