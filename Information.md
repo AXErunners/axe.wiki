@@ -1,7 +1,12 @@
+<p align="center">
+<img src="https://github.com/AXErunners/axe/raw/master/img/axe-tx-long-bk.png" width="230"/>
+</p>
+AXE is a PoS-based cryptocurrency. The network runs on a Scrypt algorithm with 10000 proof-of-work hybrid blocks.<br />
+<br />
 algorithm: Scrypt <br />
 ticker: AXE<br />
 prefix: X<br />
-type: PoW/PoS<br />
+type: hybrid PoW/PoS<br />
 PoW blocks: 10000<br />
 supply: 48927835<br />
 reward: 113<br />
