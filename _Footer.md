@@ -1,1 +1,1 @@
-🔥 [Home](https://github.com/AXErunners/axe/wiki)
+:notebook: [Home](https://github.com/AXErunners/axe/wiki)
