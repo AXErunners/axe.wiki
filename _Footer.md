@@ -1,1 +1,1 @@
-🔥[Index](https://github.com/AXErunners/axe/wiki)
+🔥 [Index](https://github.com/AXErunners/axe/wiki)
