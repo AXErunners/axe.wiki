@@ -3,6 +3,8 @@
 </p>
 
 #### AXE is a [PoS](https://github.com/AXErunners/axe/wiki/Proof-of-Stake)-based cryptocurrency; this network runs on a Scrypt algorithm with 10000 proof-of-work hybrid blocks.<br />
+:fire:<br />
+
 algorithm: Scrypt <br />
 ticker: AXE<br />
 prefix: X<br />
