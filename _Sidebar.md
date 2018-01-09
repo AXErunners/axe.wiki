@@ -3,7 +3,7 @@
 - [Information](https://github.com/AXErunners/axe/wiki/Information)
 - [Setup](https://github.com/AXErunners/axe/wiki/Setup)
 - [Proof of Stake](https://github.com/AXErunners/axe/wiki/Proof-of-Stake)
-- [Command line](https://github.com/AXErunners/axe/wiki/Command-line)
+- [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
 ### Tools
 - [block explorer](http://207.246.65.114:3001)
