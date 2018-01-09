@@ -69,4 +69,3 @@ _Debug window > Console_
 * walletlock
 * walletpassphrase <passphrase> <timeout> [stakingonly]
 * walletpassphrasechange <oldpassphrase> <newpassphrase>
-💽
