@@ -4,7 +4,7 @@
 - - -
 **Q**: Is it possible to prevent a certain amount of coins from staking?
 
-**A**: Yes. Command `reservebalance true 15` will keep 15 AXE coins spendable and out of staking. To unlock coins enter `reservebalance false`.
+**A**: Yes. Set Reserve option in Properties for Qt wallets. For terminals - command `reservebalance true 15` will keep 15 AXE coins spendable and out of staking. To unlock coins enter `reservebalance false`.
 - - - 
 **Q**: The wallet cannot connect to the main network.
 
