@@ -1,4 +1,12 @@
-Download **Axe-Qt** for your operating system from [Releases](https://github.com/AXErunners/axe/releases) page and copy _axe.conf_ to datadir.
+### Source
+Download latest **source** from [Releases](https://github.com/AXErunners/axe/releases) and build [Qt](https://github.com/AXErunners/axe/blob/master/doc/readme-qt.rst) wallet.
+
+### Binaries
+Download **Axe-Qt** binaries for your operating system from [Releases](https://github.com/AXErunners/axe/releases) page.
+
+-----
+
+Copy _axe.conf_ to **datadir**.
 
 datadir locations :
 * **windows** - %APPDATA%\AXE\
