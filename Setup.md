@@ -1,5 +1,5 @@
 ### Source
-Download latest **source** from [Releases](https://github.com/AXErunners/axe/releases) page and build [Qt](https://github.com/AXErunners/axe/blob/master/doc/readme-qt.rst) wallet.
+Download latest **source** from [Releases](https://github.com/AXErunners/axe/releases) page to build [Qt](https://github.com/AXErunners/axe/blob/master/doc/readme-qt.rst) wallet.
 
 ### Binaries
 Download **Axe-Qt** binaries for your operating system from [Releases](https://github.com/AXErunners/axe/releases) page.
