@@ -6,7 +6,7 @@ Download **Axe-Qt** binaries for your operating system from [Releases](https://g
 
 -----
 
-Copy _axe.conf_ to **datadir**.
+Copy [axe.conf](https://gist.github.com/charlesrocket/e4687d470e8d9c441055874519ca11af) to **datadir**.
 
 datadir locations :
 * **windows** - %APPDATA%\AXE\
