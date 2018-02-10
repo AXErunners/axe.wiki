@@ -1,8 +1,6 @@
 ### Index
 - [Home](https://github.com/AXErunners/axe/wiki)
 - [Information](https://github.com/AXErunners/axe/wiki/Information)
-- [Setup](https://github.com/AXErunners/axe/wiki/Setup)
-- [Proof of Stake](https://github.com/AXErunners/axe/wiki/Proof-of-Stake)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
 ### Tools
