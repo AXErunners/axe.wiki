@@ -4,3 +4,7 @@
 algorithm: X11 <br />
 ticker: AXE<br />
 prefix: P<br />
+supply: 21000000<br />
+maturity: 101 blocks
+confirmations: 6
+spacing: 2.5
