@@ -1,6 +1,6 @@
 ## Masternodes
 
-To start AXE masternode on dedicated server you will need: 
+To start AXE masternode on a dedicated server you will need: 
 * 1000 AXE collateral
 * server ubuntu with static IP ([Vultr](https://www.vultr.com/?ref=7231821))
 * Axe Core on local machine
@@ -12,7 +12,7 @@ _This guide covers masternode deployment on VPS with Ubuntu 16.04_
 Setup your local Axe wallet and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
 
 #### VPS
-Next you need to prepare your server for masternode deployment. Use following commands to open ports for AXE network traffic:
+Next, you need to prepare your server for masternode deployment. Use following commands to open ports for AXE network traffic:
 
 ```ufw allow ssh/tcp
 ufw limit ssh/tcp
@@ -58,6 +58,6 @@ Start your masternode from the local wallet. This is when you testing its curren
 ```
 * * * * * cd /home/_YOURUSERNAME_/.axecore/sentinel && ./venv/bin/python bin/sentinel.py 2>&1 >> sentinel-cron.log
 ```
-At this point status of the masternode should change to `PRE_ENABLED`. In other cases try to restart VPS daemon following by Start from the local wallet.
+At this point status of the masternode should change to `PRE_ENABLED`. In other cases try to restart VPS daemon and then Start from the local wallet.
 - - -
 For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
