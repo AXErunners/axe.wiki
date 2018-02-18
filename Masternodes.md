@@ -1,4 +1,4 @@
-## Masternodes
+## AXE Masternode deployment
 
 To start AXE masternode on a dedicated server you will need: 
 * 1000 AXE collateral
