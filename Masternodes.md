@@ -1,0 +1,63 @@
+## Masternodes
+
+To start AXE masternode on dedicated server you will need: 
+* 1000 AXE collateral
+* server ubuntu with static IP ([Vultr](https://www.vultr.com/?ref=7231821))
+* Axe Core on local machine
+* basic Linux skills
+
+_This guide covers masternode deployment on VPS with Ubuntu 16.04_
+
+#### Local environment
+Setup your local Axe wallet and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
+
+#### VPS
+Next you need to prepare your server for masternode deployment. Use following commands to open ports for AXE network traffic:
+
+```ufw allow ssh/tcp
+ufw limit ssh/tcp
+ufw allow 9937/tcp
+ufw allow 9936/tcp
+ufw logging on
+ufw enable
+```
+
+Now it is time to install `axed` on VPS. Follow [this](https://github.com/AXErunners/axe/blob/master/doc/build-unix.md) guide to build proper configuration for your server. Start the node with `axed -daemon` for a minute and close it with `axed-cli stop`. Navigate to `.axecore` datadir and edit `axe.conf` to add following settings:
+```
+#- - - -
+rpcuser=XXX
+rpcpassword=XXX
+rpcallowip=127.0.0.1
+#- - - -
+listen=1
+server=1
+daemon=1
+maxconnections=24
+#- - - -
+masternode=1
+masternodeprivkey=XXX
+externalip=XXX.XXX.XXX.XXX
+```
+* `rpcuser/password` might be random <br />
+* `externalip` is your VPS static address<br />
+* `masternodeprivkey` is generated with `masternode genkey`
+
+Start Axe daemon with `axed` and let it sync with the network. While Axe daemon is syncing, go back to your **local** machine and edit `masternode.conf` in datadir. Replace the content with your masternode's _IP_:9937, _address_ and _key_ that you generated earlier.
+
+Now it's time to finish the VPS node. Navigate to `.axecore` datadir and enter:
+```
+sudo apt-get update
+sudo apt-get install git python-virtualenv 
+sudo apt-get install virtualenv
+git clone https://github.com/AXErunners/sentinel.git
+cd sentinel
+virtualenv venv
+venv/bin/pip install -r requirements.txt
+```
+Start your masternode from the local wallet. This is when you testing its current status. Enter `venv/bin/python bin/sentinel.py`. If the node still syncing - you will see "axed not synced with network! awaiting full sync before running Sentinel.". Wait until the process is finished (check status with `axe-cli mnsync status`). After the wallet will download the blockchain, test Sentinel again with `venv/bin/python bin/sentinel.py`. If nothing's returned, add crontab entry with `crontab -e` and insert following line:
+```
+* * * * * cd /home/_YOURUSERNAME_/.axecore/sentinel && ./venv/bin/python bin/sentinel.py 2>&1 >> sentinel-cron.log
+```
+At this point status of the masternode should change to `PRE_ENABLED`. In other cases try to restart VPS daemon following by Start from the local wallet.
+- - -
+For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
