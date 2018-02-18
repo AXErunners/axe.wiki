@@ -40,7 +40,7 @@ externalip=XXX.XXX.XXX.XXX
 * `externalip` is your VPS static address<br />
 * `masternodeprivkey` is generated with `masternode genkey`
 
-Start Axe daemon with `axed` and let it sync with the network. While Axe daemon is syncing, go back to your **local** machine and edit `masternode.conf` in datadir. Replace the content with your masternode's _IP_:9937, _address_ and _key_ that you generated earlier.
+Start Axe daemon with `axed` and let it sync with the network. While Axe daemon is syncing, go back to your **local** machine and edit `masternode.conf` in datadir. Replace the content with your masternode's _IP_:9937, _address_ and _key_ that you generated earlier. [Example](https://github.com/AXErunners/axe/blob/master/doc/masternode_conf.md)
 
 Now it's time to finish the VPS node. Navigate to `.axecore` datadir and enter:
 ```
