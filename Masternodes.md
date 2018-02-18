@@ -2,7 +2,7 @@
 
 To start AXE masternode on a dedicated server you will need: 
 * 1000 AXE collateral
-* server ubuntu with static IP ([Vultr](https://www.vultr.com/?ref=7231821))
+* server with Ubuntu and static IP ([Vultr](https://www.vultr.com/?ref=7231821))
 * Axe Core on local machine
 * basic Linux skills
 
