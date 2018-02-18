@@ -2,6 +2,7 @@
 - [Home](https://github.com/AXErunners/axe/wiki)
 - [Information](https://github.com/AXErunners/axe/wiki/Information)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
+- [Masternodes](https://github.com/AXErunners/axe/wiki/Masternodes)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
 ### Tools
 - [block explorer](http://207.246.65.114:3001)
