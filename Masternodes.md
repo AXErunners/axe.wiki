@@ -16,6 +16,7 @@ Next, you need to prepare your server for masternode deployment. Use following c
 ufw limit ssh/tcp
 ufw allow 9937/tcp
 ufw allow 9936/tcp
+ufw allow 9337/tcp
 ufw logging on
 ufw enable
 ```
