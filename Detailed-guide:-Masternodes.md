@@ -6,7 +6,7 @@ To start AXE masternode on a dedicated server you will need:
 
 #### Setup VPS
 
-If you logged in as root - switch to dedicated user AXERUNNER:
+Switch to dedicated user AXERUNNER:
 ```
 adduser axerunner
 usermod -aG sudo axerunner
