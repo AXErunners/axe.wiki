@@ -12,7 +12,8 @@ Setup your local Axe wallet and let it sync with the network. After downloading 
 #### VPS
 Next, you need to prepare your server for masternode deployment. Use following commands to open ports for AXE network traffic:
 
-```ufw allow ssh/tcp
+```sudo apt-get install ufw
+ufw allow ssh/tcp
 ufw limit ssh/tcp
 ufw allow 9937/tcp
 ufw allow 9936/tcp
@@ -30,7 +31,8 @@ usermod -aG sudo XXX
 
 Check your new user account and secure ssh if needed.
 
-Now it is time to install `axed` on VPS. Follow [this](https://github.com/AXErunners/axe/blob/master/doc/build-unix.md) guide to build proper configuration for your server. Start the node with `axed -daemon` for a minute and close it with `axed-cli stop`. Navigate to `.axecore` datadir and edit `axe.conf` to add following settings:
+Now it is time to install `axed` on VPS. Follow [this](https://github.com/AXErunners/axe/blob/master/doc/build-unix.md) guide to build proper configuration for your server.<br />
+Start the node with `axed -daemon` for a minute and close it with `axed-cli stop`. Navigate to `.axecore` datadir and edit `axe.conf` to add following settings:
 ```
 #- - - -
 rpcuser=XXX
@@ -62,7 +64,9 @@ cd sentinel
 virtualenv venv
 venv/bin/pip install -r requirements.txt
 ```
-Start your masternode from the local wallet. This is when you begin testing its current status. Enter `venv/bin/python bin/sentinel.py`. If the node still syncing - you will see "axed not synced with network! awaiting full sync before running Sentinel.". Wait until the process is finished (check status with `axe-cli mnsync status`). After the wallet will download the blockchain, test Sentinel again with `venv/bin/python bin/sentinel.py`. If nothing's returned, add crontab entry with `crontab -e` and insert following line:
+Start your masternode from the local wallet. This is when you begin testing its current status. Enter `venv/bin/python bin/sentinel.py`. If the node still syncing - you will see "axed not synced with network! awaiting full sync before running Sentinel.".
+
+Wait until the process is finished (check status with `axe-cli mnsync status`). After the wallet will download the blockchain, test Sentinel again with `venv/bin/python bin/sentinel.py`. If nothing's returned, add crontab entry with `crontab -e` and insert following line:
 ```
 * * * * * cd /home/YOURUSERNAME/.axecore/sentinel && ./venv/bin/python bin/sentinel.py 2>&1 >> sentinel-cron.log
 ```
