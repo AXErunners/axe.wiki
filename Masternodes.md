@@ -21,6 +21,15 @@ ufw logging on
 ufw enable
 ```
 
+Follow these steps to create new user:
+
+```
+adduser username
+usermod -aG sudo username
+```
+
+Check your new user account and secure ssh if needed.
+
 Now it is time to install `axed` on VPS. Follow [this](https://github.com/AXErunners/axe/blob/master/doc/build-unix.md) guide to build proper configuration for your server. Start the node with `axed -daemon` for a minute and close it with `axed-cli stop`. Navigate to `.axecore` datadir and edit `axe.conf` to add following settings:
 ```
 #- - - -
