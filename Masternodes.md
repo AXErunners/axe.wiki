@@ -73,5 +73,11 @@ Wait until the process is finished (check status with `axe-cli mnsync status`). 
 * * * * * cd /home/YOURUSERNAME/.axecore/sentinel && ./venv/bin/python bin/sentinel.py 2>&1 >> sentinel-cron.log
 ```
 At this point status of the masternode should change to `PRE_ENABLED`. In other cases try to restart VPS daemon and then Start from the local wallet.
+
+If you need to update your masternode to current version - follow these steps:
+* stop the masternode
+* build new version and install it with `sudo make install`
+* let updated daemon sync with the network
+* restart updated masternode from your local wallet
 - - -
 For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
