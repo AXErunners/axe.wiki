@@ -24,6 +24,14 @@ sudo add-apt-repository ppa:bitcoin/bitcoin
 sudo apt-get update
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
 sudo apt-get install libminiupnpc-dev libzmq3-dev
+sudo ufw allow ssh/tcp
+sudo ufw limit ssh/tcp
+sudo ufw allow 9937/tcp
+sudo ufw allow 9936/tcp
+sudo ufw allow 9337/tcp
+sudo ufw logging on
+sudo ufw disable
+sudo ufw enable
 ```
 
 #### Install AXE on VPS
@@ -31,3 +39,23 @@ sudo apt-get install libminiupnpc-dev libzmq3-dev
 git clone https://github.com/axerunners/axe
 cd axe && cd depends && make
 cd .. && ./autogen.sh && ./configure --without-gui && make && sudo make install
+axed -daemon
+axe-cli stop
+```
+#### Install AXE on local machine (download binaries or build fo
+
+
+```
+cd ~ && cd .axecore
+nano axe.conf
+```
+Insert following:
+```
+rpcuser=<any user>
+rpcpassword=<any user>
+rpcallowip=127.0.0.1
+listen=1
+server=1
+daemon=1
+masternode=1
+```
