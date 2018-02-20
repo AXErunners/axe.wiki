@@ -24,8 +24,8 @@ ufw enable
 Follow these steps to create new user:
 
 ```
-adduser username
-usermod -aG sudo username
+adduser XXX
+usermod -aG sudo XXX
 ```
 
 Check your new user account and secure ssh if needed.
