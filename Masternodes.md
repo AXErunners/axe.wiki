@@ -12,7 +12,8 @@ Setup your local Axe wallet and let it sync with the network. After downloading 
 #### VPS
 Next, you need to prepare your server for masternode deployment. Use following commands to open ports for AXE network traffic:
 
-```sudo apt-get install ufw
+```
+sudo apt-get install ufw
 ufw allow ssh/tcp
 ufw limit ssh/tcp
 ufw allow 9937/tcp
