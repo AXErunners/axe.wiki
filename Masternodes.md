@@ -14,13 +14,14 @@ Next, you need to prepare your server for masternode deployment. Use following c
 
 ```
 sudo apt-get install ufw
-ufw allow ssh/tcp
-ufw limit ssh/tcp
-ufw allow 9937/tcp
-ufw allow 9936/tcp
-ufw allow 9337/tcp
-ufw logging on
-ufw enable
+sudo ufw allow ssh/tcp
+sudo ufw limit ssh/tcp
+sudo ufw allow 9937/tcp
+sudo ufw allow 9936/tcp
+sudo ufw allow 9337/tcp
+sudo ufw logging on
+sudo ufw disable
+sudo ufw enable
 ```
 
 Follow these steps to create new user:
