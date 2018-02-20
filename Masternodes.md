@@ -53,7 +53,7 @@ cd sentinel
 virtualenv venv
 venv/bin/pip install -r requirements.txt
 ```
-Start your masternode from the local wallet. This is when you testing its current status. Enter `venv/bin/python bin/sentinel.py`. If the node still syncing - you will see "axed not synced with network! awaiting full sync before running Sentinel.". Wait until the process is finished (check status with `axe-cli mnsync status`). After the wallet will download the blockchain, test Sentinel again with `venv/bin/python bin/sentinel.py`. If nothing's returned, add crontab entry with `crontab -e` and insert following line:
+Start your masternode from the local wallet. This is when you begin testing its current status. Enter `venv/bin/python bin/sentinel.py`. If the node still syncing - you will see "axed not synced with network! awaiting full sync before running Sentinel.". Wait until the process is finished (check status with `axe-cli mnsync status`). After the wallet will download the blockchain, test Sentinel again with `venv/bin/python bin/sentinel.py`. If nothing's returned, add crontab entry with `crontab -e` and insert following line:
 ```
 * * * * * cd /home/YOURUSERNAME/.axecore/sentinel && ./venv/bin/python bin/sentinel.py 2>&1 >> sentinel-cron.log
 ```
