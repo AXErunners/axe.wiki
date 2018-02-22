@@ -45,7 +45,7 @@ rpcport=9337
 listen=1
 server=1
 daemon=1
-maxconnections=24
+maxconnections=64
 #- - - -
 masternode=1
 masternodeprivkey=XXX
