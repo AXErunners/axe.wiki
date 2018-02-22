@@ -40,6 +40,7 @@ Start the node with `axed -daemon` for a minute and close it with `axed-cli stop
 rpcuser=XXX
 rpcpassword=XXX
 rpcallowip=127.0.0.1
+rpcport=9337
 #- - - -
 listen=1
 server=1
