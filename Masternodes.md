@@ -81,4 +81,5 @@ If you need to update your masternode to current version - follow these steps:
 * let updated daemon sync with the network
 * restart updated masternode from your local wallet
 - - -
+[Detailed guide](https://github.com/AXErunners/axe/wiki/Detailed-guide:-Masternodes)<br />
 For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
