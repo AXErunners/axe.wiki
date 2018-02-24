@@ -1,13 +1,13 @@
 **List of supported commands** <br />
 _Debug window > Console_
-#### Addressindex
+== Addressindex ==
 * getaddressbalance
 * getaddressdeltas
 * getaddressmempool
 * getaddresstxids
 * getaddressutxos
 
-#### Axe
+== Axe ==
 * getgovernanceinfo
 * getpoolinfo
 * getsuperblockbudget index
@@ -21,7 +21,7 @@ _Debug window > Console_
 * spork <name> [<value>]
 * voteraw <masternode-tx-hash> <masternode-tx-index> <governance-hash> <vote-signal> [yes|no|abstain] <time> <vote-sig>
 
-#### Blockchain
+== Blockchain ==
 * getbestblockhash
 * getblock "hash" ( verbose )
 * getblockchaininfo
@@ -41,25 +41,25 @@ _Debug window > Console_
 * verifychain ( checklevel numblocks )
 * verifytxoutproof "proof"
 
-#### Control
+== Control ==
 * debug ( 0|1|addrman|alert|bench|coindb|db|lock|rand|rpc|selectcoins|mempool|mempoolrej|net|proxy|prune|http|libevent|tor|zmq|axe|privatesend|instantsend|masternode|spork|keepass|mnpayments|gobject )
 * getinfo
 * help ( "command" )
 * stop
 
-#### Generating
+== Generating ==
 * generate numblocks
 * getgenerate
 * setgenerate generate ( genproclimit )
 
-#### Mining
+== Mining ==
 * getblocktemplate ( "jsonrequestobject" )
 * getmininginfo
 * getnetworkhashps ( blocks height )
 * prioritisetransaction <txid> <priority delta> <fee delta>
 * submitblock "hexdata" ( "jsonparametersobject" )
 
-#### Network
+== Network ==
 * addnode "node" "add|remove|onetry"
 * clearbanned
 * disconnectnode "node" 
@@ -73,7 +73,7 @@ _Debug window > Console_
 * setban "ip(/netmask)" "add|remove" (bantime) (absolute)
 * setnetworkactive true|false
 
-#### Rawtransactions
+== Rawtransactions ==
 * createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime )
 * decoderawtransaction "hexstring"
 * decodescript "hex"
@@ -82,7 +82,7 @@ _Debug window > Console_
 * sendrawtransaction "hexstring" ( allowhighfees instantsend )
 * signrawtransaction "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] ["privatekey1",...] sighashtype )
 
-#### Util
+== Util ==
 * createmultisig nrequired ["key",...]
 * estimatefee nblocks
 * estimatepriority nblocks
@@ -91,7 +91,7 @@ _Debug window > Console_
 * validateaddress "axeaddress"
 * verifymessage "axeaddress" "signature" "message"
 
-#### Wallet
+== Wallet ==
 * abandontransaction "txid"
 * addmultisigaddress nrequired ["key",...] ( "account" )
 * backupwallet "destination"
