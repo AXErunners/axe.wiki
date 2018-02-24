@@ -42,7 +42,7 @@ cd .. && ./autogen.sh && ./configure --without-gui && make && sudo make install
 axed -daemon
 axe-cli stop
 ```
-#### Build AXE on local machine (or download [binaries](https://github.com/AXErunners/axe/releases))
+#### Build AXE on local machine
 ```
 sudo apt-get install git build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
 sudo apt-get install libminiupnpc-dev
@@ -57,6 +57,7 @@ cd .. && ./autogen.sh && ./configure && make && sudo make install
 axed -daemon
 axe-cli stop
 ```
+You could also download [binaries](https://github.com/AXErunners/axe/releases) instead of building the source.<br />
 Edit `axe.conf` in your datadir
 ```
 cd ~ && cd .axecore
