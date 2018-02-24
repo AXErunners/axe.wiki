@@ -42,7 +42,7 @@ cd .. && ./autogen.sh && ./configure --without-gui && make && sudo make install
 axed -daemon
 axe-cli stop
 ```
-#### Install AXE on local machine (download binaries or build from the source)
+#### Build AXE on local machine (or download [binaries](https://github.com/AXErunners/axe/releases))
 ```
 sudo apt-get install git build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
 sudo apt-get install libminiupnpc-dev
