@@ -17,7 +17,7 @@ Prepare the system:
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install git python-virtualenv virtualenv fail2ban 
-sudo apt-get install uwf
+sudo apt-get install ufw
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
 sudo apt-get install libboost-all-dev
 sudo add-apt-repository ppa:bitcoin/bitcoin
