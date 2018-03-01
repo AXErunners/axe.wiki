@@ -32,7 +32,14 @@ sudo ufw allow 9337/tcp
 sudo ufw logging on
 sudo ufw disable
 sudo ufw enable
+fallocate -l 4G /swapfile
+chmod 600 /swapfile
+mkswap /swapfile
+swapon /swapfile
+nano /etc/fstab
 ```
+enter the following file at the end:
+`/swapfile none swap sw 0 0`
 
 #### Install AXE on VPS
 ```
