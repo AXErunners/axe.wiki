@@ -11,3 +11,6 @@ spacing: 2.5<br />
 diff: DGW <br />
 port: 9937<br />
 rpc port: 9337<br />
+
+block reward:<br />
+defined by Moore's Law with min/max base subsidy 5/25 AXE
