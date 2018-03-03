@@ -126,3 +126,6 @@ Wait until the process is finished (check status with axe-cli mnsync status). Af
 
 #### Start your masternode
 Go to your local wallet's masternode tab (on/off switch in Options) and start your masternode.
+
+And remember:
+> _If you are running a masternode you need to be fairly familiar with network administration and securing your host._ - Evan Duffield.
