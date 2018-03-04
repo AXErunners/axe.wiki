@@ -5,7 +5,7 @@ algorithm: X11 <br />
 ticker: AXE<br />
 prefix: P<br />
 supply: 21000000<br />
-maturity: 101 blocks<br />
+maturity: 101<br />
 confirmations: 6<br />
 spacing: 2.5 min<br />
 diff: DGW <br />
