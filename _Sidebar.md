@@ -10,6 +10,6 @@
 - [vanitygen](https://github.com/exploitagency/vanitygen-plus)
 
 ### Community
-[Website](https://axerunners.github.io/website)<br />
+[Website](https://axerunners.github.io)<br />
 [Slack](https://axe-slack.herokuapp.com)<br />
 [Discord](https://discord.gg/RKE5PD9)
