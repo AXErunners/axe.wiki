@@ -4,6 +4,9 @@ To start AXE masternode on a dedicated server you will need:
 * Axe Core on local machine
 * basic Linux skills
 
+#### Local environment
+Setup your local Axe wallet and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
+
 #### Setup VPS
 
 Switch to dedicated user AXERUNNER:
