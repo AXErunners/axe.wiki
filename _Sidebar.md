@@ -4,7 +4,7 @@
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 - [Masternodes](https://github.com/AXErunners/axe/wiki/Masternodes)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
-### Tools
+### Tools & Services
 - [block explorer](http://207.246.65.114:3001)
 - [p2pool-axe](https://github.com/AXErunners/p2pool-axe)
 - [electrumx](https://github.com/kyuupichan/electrumx)
