@@ -8,7 +8,7 @@ supply: 21000000<br />
 maturity: 101<br />
 confirmations: 6<br />
 spacing: 2.5 min<br />
-diff: DGW <br />
+diff: KGW/DGW <br />
 port: 9937<br />
 rpc port: 9337<br />
 <br />
