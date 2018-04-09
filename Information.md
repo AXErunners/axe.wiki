@@ -13,6 +13,6 @@ port: 9937<br />
 rpc port: 9337<br />
 <br />
 block reward:<br />
-defined by Moore's Law with min/max base subsidy 5/25 AXE
+defined by Moore's Law with min/max base subsidy 5/25 AXE<br />
 <br />
 smart contracts: atomic-swap powered<br />
