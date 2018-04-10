@@ -9,6 +9,7 @@ maturity: 101<br />
 confirmations: 6<br />
 spacing: 2.5 min<br />
 diff: KGW/DGW <br />
+block size: 2MB <br />
 port: 9937<br />
 rpc port: 9337<br />
 <br />
