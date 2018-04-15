@@ -13,6 +13,5 @@ block size: 2MB <br />
 port: 9937<br />
 rpc port: 9337<br />
 <br />
-block reward: defined by Moore's Law with min/max base subsidy 5/25 AXE<br />
-<br />
-smart contracts: atomic-swap powered<br />
+block reward: defined by Moore’s Law with min/max base subsidy 5/25 AXE<br />
+smart contracts: atomic-swap powered/HTLC
