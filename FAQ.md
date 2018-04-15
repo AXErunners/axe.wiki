@@ -5,4 +5,4 @@
 
 **Q**: How to use bootstrap file?<br />
 
-**A**: Download `bootstrap.dat` from [Releases](https://github.com/AXErunners/axe/releases) copy it into your `$datadir`.
+**A**: Download `bootstrap.dat` from [Releases](https://github.com/AXErunners/axe/releases) and place it in the AXE datadir.
