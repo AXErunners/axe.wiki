@@ -89,7 +89,7 @@ externalip=XXX.XXX.XXX.XXX
 * `rpcuser/password` might be random <br />
 * `externalip` is your VPS static address<br />
 * `masternodeprivkey` is generated with `masternode genkey`
-
+```
 #### Finish local wallet setup
 Go to your local datadir and edit masternode.conf to make it look like example below
 ```
@@ -100,7 +100,7 @@ mn2 127.0.0.4:9937 92Da1aYg6sbenP6uwskJgEY2XWB5LwJ7bXRqc3UPeShtHWJDjDv 5d898e782
 * `127.0.0.2:9937` is the IP address of your VPS and Axe RPC port `9337`
 * `93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg` is your masternode private key
 * `5d898e78244f3206e0105f421cdb071d95d111a51cd88eb5511fc0dbf4bfd95f 1` is the mn transaction output from `masternode outputs`
-
+```
 #### Install Sentinel on the VPS
 ```
 sudo apt-get update
