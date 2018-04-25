@@ -37,7 +37,7 @@ sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
-
+```
 #### Install AXE on VPS
 ```
 git clone https://github.com/axerunners/axe
