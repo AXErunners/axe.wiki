@@ -1,6 +1,7 @@
 ### Index
 - [Home](https://github.com/AXErunners/axe/wiki)
 - [Information](https://github.com/AXErunners/axe/wiki/Information)
+- [Electrum](https://github.com/AXErunners/axe/wiki/SPV)
 - [Commands](https://github.com/AXErunners/axe/wiki/Commands)
 - [Masternodes](https://github.com/AXErunners/axe/wiki/Masternodes)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
