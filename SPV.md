@@ -1,6 +1,6 @@
 # SPV protocol
 ![](https://raw.githubusercontent.com/AXErunners/media/master/etc/electrum-axe-v3064macos-scrnsht.png)
-[Thin client](https://github.com/AXErunners/electrum-axe) downloads the blockchain headers from [electrumx](https://github.com/kyuupichan/electrumx) nodes and performs **S**imple **P**ayment **V**erification. Electrum clients are not verifying blocks since they don't have a full copy of the blockchain. This allows low resource usage and faster operations.
+[Thin client](https://github.com/AXErunners/electrum-axe) downloads the blockchain headers from [electrumx](https://github.com/kyuupichan/electrumx) nodes and performs **S**imple **P**ayment **V**erification. Electrum clients are not verifying blocks since they don't have a full copy of the blockchain.
  
 ![](https://raw.githubusercontent.com/AXErunners/media/master/etc/electrum-axe-wzd-seed-v3064macos-scrnsht.jpg)
 
