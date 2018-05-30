@@ -4,4 +4,4 @@
  
 ![](https://raw.githubusercontent.com/AXErunners/media/master/etc/electrum-axe-wzd-seed-v3064macos-scrnsht.jpg)
 
-Electrum client is an [HD wallet](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki) that generates mnemonic seed as a private key. These seeds don't require frequent backups and enabling easier management.
+Electrum client is an [HD wallet](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki) that generates mnemonic seed as a private key. These seeds do not require regular backups, enables simpler administration.
