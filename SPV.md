@@ -1,7 +1,7 @@
 # SPV protocol
 ![](https://raw.githubusercontent.com/AXErunners/media/master/etc/electrum-axe-v3064macos-scrnsht.png)
-[Thin client](https://github.com/AXErunners/electrum-axe) downloads the blockchain headers from [electrumx](https://github.com/kyuupichan/electrumx) nodes and performs **S**imple **P**ayment **V**erification. Electrum clients are not verifying blocks since they don't have a full copy of the blockchain.
+[Electrum client](https://github.com/AXErunners/electrum-axe) (thin client) downloads the blockchain headers from [electrumx](https://github.com/kyuupichan/electrumx) nodes and performs Simple Payment Verification. Electrum clients are not verifying blocks since they don't have a full copy of the blockchain. This protocol allows low resource usage and faster workflow.
  
 ![](https://raw.githubusercontent.com/AXErunners/media/master/etc/electrum-axe-wzd-seed-v3064macos-scrnsht.jpg)
 
-Electrum client is an [HD wallet](https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Deterministic_wallet) that generates mnemonic seed as private key. This allows simplified key management and and eliminates the need of regular backups.
+Electrum client is an [HD wallet](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki) that generates mnemonic seed as a private key. These seeds don't require frequent backups and enabling easier management.
