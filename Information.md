@@ -3,7 +3,7 @@
 </p>
 algorithm: X11 <br />
 ticker: AXE<br />
-prefix: P<br />
+prefix: P, 7<br />
 supply: 21000000<br />
 maturity: 101<br />
 confirmations: 6<br />
