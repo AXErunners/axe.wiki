@@ -10,7 +10,7 @@
 - [barterdex](https://github.com/KomodoPlatform/BarterDEX)
 - [p2pool-axe](https://github.com/AXErunners/p2pool-axe)
 - [electrumx](https://github.com/kyuupichan/electrumx)
-- [wallet generator](https://axerunners.github.io/axe-wallet-generator)
+- [wallet generator](https://axerunners.github.io/wallet-generator)
 - [bip39](https://github.com/iancoleman/bip39)
 - [pycoin](https://github.com/richardkiss/pycoin)
 - [vanitygen](https://github.com/exploitagency/vanitygen-plus)
