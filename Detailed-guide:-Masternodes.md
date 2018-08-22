@@ -32,7 +32,7 @@ sudo ufw allow 9337/tcp
 sudo ufw logging on
 sudo ufw disable
 sudo ufw enable
-sudo fallocate -l 2G /swapfile
+sudo fallocate -1 2G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
