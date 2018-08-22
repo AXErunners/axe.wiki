@@ -28,7 +28,7 @@ Follow these steps to create new user:
 
 ```
 adduser XXX
-usermod -aG sudo XXX
+sudo usermod -aG sudo XXX
 ```
 
 Check your new user account and secure ssh if needed.
