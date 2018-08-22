@@ -9,7 +9,7 @@ To start AXE masternode on a dedicated server you will need:
 Switch to dedicated user AXERUNNER:
 ```
 adduser axerunner
-usermod -aG sudo axerunner
+sudo usermod -aG sudo axerunner
 su axerunner
 ```
 Prepare the system:
