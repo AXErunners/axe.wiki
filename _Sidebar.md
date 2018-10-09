@@ -9,6 +9,7 @@
 - [block explorer](http://207.246.65.114:3001)
 - [barterdex](https://github.com/KomodoPlatform/BarterDEX)
 - [p2pool-axe](https://github.com/AXErunners/p2pool-axe)
+- [axe-gitian](https://github.com/AXErunners/axe-gitian)
 - [electrumx](https://github.com/kyuupichan/electrumx)
 - [wallet generator](https://axerunners.github.io/wallet-generator)
 - [bip39](https://github.com/iancoleman/bip39)
