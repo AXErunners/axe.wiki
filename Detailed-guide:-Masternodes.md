@@ -46,7 +46,8 @@ cd .. && ./autogen.sh && ./configure --without-gui && make && sudo make install
 axed -daemon
 axe-cli stop
 ```
-#### Build AXE on local machine
+#### Generate masternode key on local machine
+Download AXE core from [releases](https://github.com/AXErunners/axe/releases) or build from source:
 ```
 sudo apt-get install git build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
 sudo apt-get install libminiupnpc-dev
@@ -61,7 +62,6 @@ cd .. && ./autogen.sh && ./configure && make && sudo make install
 axed -daemon
 axe-cli stop
 ```
-You could also download [binaries](https://github.com/AXErunners/axe/releases) instead of building the source.<br />
 
 Open your local Axe wallet (`axe-qt`)and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
 
