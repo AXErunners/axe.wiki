@@ -63,7 +63,7 @@ axed -daemon
 axe-cli stop
 ```
 
-Open your local Axe wallet (`axe-qt`)and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
+Open your local Axe wallet (`axe-qt`) and let it sync with the network. After downloading the blockchain you can create masternode address with the key. Open debug console to enter `masternode genkey` and `getaccountaddress mn`. Send 1000 AXE to just generated `mn` address.
 
 #### Go back to VPS to edit `axe.conf` in datadir
 ```
