@@ -11,6 +11,7 @@ Switch to dedicated user AXERUNNER:
 adduser axerunner
 sudo usermod -aG sudo axerunner
 su axerunner
+cd ~
 ```
 Prepare the system:
 ```
