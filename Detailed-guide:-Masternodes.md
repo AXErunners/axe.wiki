@@ -98,7 +98,7 @@ mn1 127.0.0.2:9937 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 7603c20a0
 mn2 127.0.0.4:9937 92Da1aYg6sbenP6uwskJgEY2XWB5LwJ7bXRqc3UPeShtHWJDjDv 5d898e78244f3206e0105f421cdb071d95d111a51cd88eb5511fc0dbf4bfd95f 1
 ```
 * `mn1` is the alias of your masternode
-* `127.0.0.2:9937` is the IP address of your VPS and Axe RPC port `9337`
+* `127.0.0.2:9937` is the IP address of your VPS and Axe port `9937`
 * `93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg` is your masternode private key
 * `5d898e78244f3206e0105f421cdb071d95d111a51cd88eb5511fc0dbf4bfd95f 1` is the mn transaction output from `masternode outputs`
 
