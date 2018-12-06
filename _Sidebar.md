@@ -6,7 +6,7 @@
 - [Masternodes](https://github.com/AXErunners/axe/wiki/Masternodes)
 - [FAQ](https://github.com/AXErunners/axe/wiki/FAQ)
 ### Tools & Services
-- [block explorer](http://207.246.65.114:3001)
+- [block explorer](http://207.246.65.114:3001/insight)
 - [barterdex](https://github.com/KomodoPlatform/BarterDEX)
 - [p2pool-axe](https://github.com/AXErunners/p2pool-axe)
 - [axe-gitian](https://github.com/AXErunners/axe-gitian)
