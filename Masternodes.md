@@ -83,7 +83,7 @@ If you need to update your masternode to current version - follow these steps:
 * let updated daemon sync with the network
 * restart updated masternode from your local wallet
 - - -
-### Binary deployment
+# Binary deployment
 
 To deploy AXE masternode on VPS you need to create private key in your local wallet that would be a control wallet for your masternode park. Open AXE Core and enter the following in the `Debug Console`:
 
