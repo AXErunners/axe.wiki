@@ -83,8 +83,10 @@ If you need to update your masternode to current version - follow these steps:
 * let updated daemon sync with the network
 * restart updated masternode from your local wallet
 - - -
-# Binary deployment
+[Detailed guide](https://github.com/AXErunners/axe/wiki/Detailed-guide:-Masternodes)<br />
+For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
 
+# Binary deployment
 To deploy AXE masternode on VPS you need to create private key in your local wallet that would be a control wallet for your masternode park. Open AXE Core and enter the following in the `Debug Console`:
 
 ```
@@ -108,7 +110,6 @@ masternode outputs
 Open Masternode configuration file and replace the example with your node's IP, private key and tx output from previous command.
 
 #### Prepare
-
 Now login on your VPS with and create new user if its a fresh VPS instance (root login).
 
 ```
@@ -139,20 +140,14 @@ sudo apt-get install python virtualenv git unzip pv
 ```
 
 #### Download
-
 ```
 cd ~ && git clone https://github.com/axerunners/axerunner
 ```
 
 #### Install
-
 ```
 axerunner/axerunner install
 ```
 
 ##### Post
-
 Follow the instructions in `axerunner` - install sentinel with `axerunner/axerunner install sentinel` and insert masternode private key in the `axe.conf`.
-- - -
-[Detailed guide](https://github.com/AXErunners/axe/wiki/Detailed-guide:-Masternodes)<br />
-For more information check with official [Slack](https://axe-slack.herokuapp.com)/[Discord](https://discord.gg/RKE5PD9)
