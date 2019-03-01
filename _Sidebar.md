@@ -15,7 +15,6 @@
 - [wallet generator](https://axerunners.github.io/wallet-generator)
 - [bip39](https://github.com/iancoleman/bip39)
 - [pycoin](https://github.com/richardkiss/pycoin)
-- [vanitygen](https://github.com/exploitagency/vanitygen-plus)
 
 ### Community
 [Website](https://axerunners.github.io)<br />
