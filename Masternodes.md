@@ -1,1 +1,1 @@
-### [Page moved](https://docs.axecore.net/en/master/masternodes/index.html)
+### [Moved](https://docs.axecore.net/en/master/masternodes/index.html)
